@@ -7,4 +7,9 @@ class car(vehicle):
 class bike(vehicle):
     def rev(self):
         print("bike is starting")
-        
+c=car()
+c.start()
+c.move()
+d=bike()
+d.rev()
+d.start()
